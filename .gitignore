@@ -1,0 +1,4 @@
+out/
+*.class
+ecommerce_data.dat
+.vscode/
